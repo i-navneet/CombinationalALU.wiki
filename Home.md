@@ -1,5 +1,5 @@
 Welcome to the CombinationalALU wiki!<br/>
-<a href = "example.com"> Click Here to know More! </a>
+<a href = "http://www.example.com"> Click Here to know More! </a>
 <h1> System Requirement Specification </h1>
 <ol type="1">
 <li> <a href = "#C1">Purpose</a></li>
